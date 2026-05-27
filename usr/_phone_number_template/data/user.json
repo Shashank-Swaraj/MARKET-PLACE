@@ -1,0 +1,11 @@
+{
+  "id": "user_uuid_here",
+  "name": "Seller Name",
+  "email": "seller@example.com",
+  "phone": "919876543210",
+  "country": "India",
+  "state": "Maharashtra",
+  "city": "Mumbai",
+  "area": "Andheri West",
+  "joinedAt": "2026-05-28T00:00:00.000Z"
+}

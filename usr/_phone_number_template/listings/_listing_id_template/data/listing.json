@@ -1,0 +1,19 @@
+{
+  "id": "listing_uuid_here",
+  "userId": "user_uuid_here",
+  "sellerPhone": "919876543210",
+  "type": "Product",
+  "name": "Example listing name",
+  "detail": "Description of the product or service.",
+  "category": "Electronics",
+  "subcategory": "Mobiles",
+  "country": "India",
+  "state": "Maharashtra",
+  "city": "Mumbai",
+  "area": "Andheri West",
+  "price": 10000,
+  "photos": [
+    "pics/photo-1.jpg"
+  ],
+  "createdAt": "2026-05-28T00:00:00.000Z"
+}

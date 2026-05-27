@@ -1,0 +1,10 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">LocalBazaar logo</title>
+  <desc id="desc">A market stall shaped logo with the letters LB.</desc>
+  <rect width="96" height="96" rx="18" fill="#18212f"/>
+  <path d="M18 34h60l-7-14H25l-7 14Z" fill="#f4b740"/>
+  <path d="M20 34h14v10a7 7 0 0 1-14 0V34Zm14 0h14v10a7 7 0 0 1-14 0V34Zm14 0h14v10a7 7 0 0 1-14 0V34Zm14 0h14v10a7 7 0 0 1-14 0V34Z" fill="#fbf8f1"/>
+  <path d="M22 48h52v28H22V48Z" fill="#0f766e"/>
+  <path d="M31 58h8v10h11v8H31V58Zm24 0h10c6 0 10 3 10 8s-4 10-11 10h-9V58Zm8 7v4h2c2 0 3-1 3-2s-1-2-3-2h-2Z" fill="#ffffff"/>
+  <path d="M22 76h52v4H22v-4Z" fill="#d85b45"/>
+</svg>
